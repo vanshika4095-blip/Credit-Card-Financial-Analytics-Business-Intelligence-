@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Credit Card Financial Analytics & Business Intelligence
 
 ## Project Overview
@@ -324,3 +325,6 @@ Credit Card Financial Analytics
 ├── requirements.txt
 ├── README.md
 └── README_PROJECT_BRIEF.md
+=======
+# Credit-Card-Financial-Analytics-Business-Intelligence-
+>>>>>>> 7ad0d73f426d0dc65839829424dc145232696a24
